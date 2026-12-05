@@ -1,0 +1,19 @@
+---
+title: "words are important"
+author: Jenny Richmond Ph.D
+format:
+  revealjs:
+    slide-number: c/t
+    show-slide-number: all
+    theme: dracula
+    footer: "[www.revealresearch.org](https://www.revealresearch.org)"
+  pdf: default
+---
+
+## watch out for
+
+1. naked numbers 
+2. "and" 
+3. messy middle
+4. fuzzy timeframes
+5. open text
