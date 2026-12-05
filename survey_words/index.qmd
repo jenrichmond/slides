@@ -1,6 +1,5 @@
 ---
 title: "words are important"
-author: Jenny Richmond Ph.D
 format:
   revealjs:
     slide-number: c/t
@@ -10,7 +9,7 @@ format:
   pdf: default
 ---
 
-## watch out for
+# watch out for
 
 1. naked numbers 
 2. "and" 
