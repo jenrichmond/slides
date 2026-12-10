@@ -1,6 +1,6 @@
 ---
 title: "what they forgot to teach you about doing research"
-subtitle: "your first research project"
+subtitle: "things that will surprise you"
 author: Jenny Richmond Ph.D
 format:
   revealjs:
@@ -18,20 +18,11 @@ format:
 
 <br>
 
-[www.jennyslides.netlify.app/wtf-first-project/](https://jennyslides.netlify.app/wtf-first-project/)
-
-
+[www.jennyslides.netlify.app/wtf-surprise/](https://jennyslides.netlify.app/wtf-surprise/)
 
 
 ---
 
-# You will forget your own decisions. 
-
-# There is no point where you have "read enough."
-
-# Your supervisor expects you to set the agenda.
-
-# Your data will be messier than any stats class.
 
 
 
@@ -75,33 +66,41 @@ format:
 
 ---
 
-## the overwhelm toolkit
-<br>
+## Four things..
 
-- Problem 1: there is too much to keep track of
-- Problem 2: there is too much to read
-- Problem 3: there is too much interpersonal uncertainty
+1. You will forget.
+
+2.  Reading for research is different.
+
+3. Your supervisor expects you to set the agenda.
+
+4. Your data will be messier than any stats class.
 
 
-> You will leave today with three tools that will save you time, reduce overwhelm, and reclaim headspace for the important stuff
+
+# You will forget. 
 
 
-# problem 1. there is too much to keep track of
+## running a research project involves making many many small decisions
 
-------------------------------------------------------------------------
+At the time, they seem so inconsequential, they are barely worth writing down
 
-## research is a lot
+-   which experimental design
+-   what measure for your DV
+-   which analysis approach
+-   supervisor's suggestion about X
 
-When you come to write up your thesis, you will not remember...
 
--   why you made that decision
--   where that measure came from
--   how you decided on that analysis
--   what your supervisor said about X
+## thesis = what you did and why
 
-Unless you have a way of keeping track of everything.
+- why you chose X design
+- where the key measure came from
+- why your question is best analysed by X approach
+- raionale behind supervisor's advice
 
-------------------------------------------------------------------------
+
+When you come to write your method/results, you will thank you past self if you have clearly documented every decision.
+
 
 ## the everything notebook
 
@@ -116,7 +115,36 @@ A place to document your project in a way that creates headspace for current you
 -   how did it go?
 -   what's next?
 
+---
+
+## daily log +
+
 But used most effectively, it is a **metacognitive learning tool**.
+
+
+::::: columns
+::: {.column width="50%"}
+
+- What feels confusing?
+- What was surprising?
+- Where did you get stuck?
+- What do you need help with?
+- What did you decide today? How did that come about?
+
+:::
+
+::: {.column width="50%"}
+
+- What did you avoid doing?
+- What slowed you down?
+- What was a win today?
+- What would make tomorrow easier?
+- What is the smallest next step?
+
+:::
+
+:::::
+
 
 [Everything Notebook prompts](https://docs.google.com/document/d/18bE6di4qFSmfhgz3v7G_YqBHfmXu4NgM1iptDdrXAzc/edit?tab=t.0)
 
@@ -126,7 +154,7 @@ But used most effectively, it is a **metacognitive learning tool**.
 
 <br>
 
-In addition to a **daily log**, you might also want to create sections for anything else you want to not lose track of.
+In addition to a **daily log+**, you might also want to create sections for anything else you want to not lose track of.
 
 -   meeting notes
 -   reading reactions
@@ -160,8 +188,18 @@ Digital
 
 
 
+# Reading for research is different.
 
-# problem 2. there is too much to read
+## commonly asked reading questions
+
+-   How do I get my head around the literature?
+-   How do I find the "gap" in the literature?
+-   How do I know if I have read enough?
+-   What is the best way to keep notes about what I read?
+
+
+> Reading for research differs from undergrad in scope (much broader) and goal (identify patterns)
+
 
 
 ## keep track of what you read
@@ -187,14 +225,10 @@ Other options Mendeley (also free), Endnote (institution licence)
 
 ------------------------------------------------------------------------
 
-## commonly asked reading questions
+## make useful notes
 
--   How do I get my head around the literature?
--   How do I find the "gap" in the literature?
--   How do I know if I have read enough?
--   What is the best way to keep notes about what I read?
-
-------------------------------------------------------------------------
+1. [the reading matrix](https://docs.google.com/spreadsheets/d/1Rh3QWSw5cXLwUWioiUBkURTy9jo51TNtAC4g6i7v9TQ/edit?gid=0#gid=0)
+2. [summary & reaction](https://docs.google.com/document/d/1XLi1DrYP9QdGKYYJ3j0Mr905puc8ml_YycB2RXdtlD4/edit?usp=sharing)
 
 ## the reading matrix
 
@@ -203,6 +237,10 @@ Other options Mendeley (also free), Endnote (institution licence)
 Take notes in a spreadsheet, set up columns to help you see patterns.
 
 [Reading matrix template](https://docs.google.com/spreadsheets/d/1Rh3QWSw5cXLwUWioiUBkURTy9jo51TNtAC4g6i7v9TQ/edit?gid=0#gid=0)
+
+- customise columns to your research
+- use codes so that you can sort sheet by columns of interest
+
 :::
 
 ::: {.column width="40%"}
@@ -211,7 +249,20 @@ Take notes in a spreadsheet, set up columns to help you see patterns.
 :::::
 
 
-# problem 3. there is too much interpersonal uncertainty
+## summary and reaction
+
+- make notes about
+  - what the study did and what they found (summary)
+  - what you were thinking as your read the paper (reaction)
+    - IMPORTANT: how does the study relate to your project 
+  
+    
+
+> these notes could go in your everything notebook; document your thinking about your thinking (metacognition)
+
+[summary & reaction template](https://docs.google.com/document/d/1XLi1DrYP9QdGKYYJ3j0Mr905puc8ml_YycB2RXdtlD4/edit?usp=sharing)
+
+# Your supervisor expects you to set the agenda.
 
 
 ## managing your research supervisor
@@ -219,7 +270,7 @@ Take notes in a spreadsheet, set up columns to help you see patterns.
 The student/supervisor relationship is not the same as...
 
 ::::: columns
-::: {.column width="60%"}
+::: {.column width="40%"}
 
 <br>
 
@@ -230,11 +281,11 @@ The student/supervisor relationship is not the same as...
 
 :::
 
-::: {.column width="40%"}
+::: {.column width="60%"}
 
 <br>
 
-Start a curious conversation:
+Start with a curious conversation:
 
 > *I just want to make sure that I am making the most of this time, can we have a chat about how you see supervision working best?*
 
@@ -243,7 +294,7 @@ Start a curious conversation:
 
 ## curious conversation prep
 
-You need to think about
+Before the meeting, think about...
 
 -   how do you work best when collaborating with others?
 -   how do you typically react to feedback in other contexts?
@@ -313,43 +364,119 @@ You need to think about
 
 > Supervisors are just people; brilliant and busy people. They want to see you succeed but their attention is drawn in many directions. A slow response shouldn't be taken personally. It is ok to followup if you haven't had a reply within 48 hours. Raise issues early and respectfully. Most importantly, make it easy for your supervisor to help you.
 
-------------------------------------------------------------------------
-
-## the overwhelm toolkit
 
 
-- the Everything Notebook
+# Your data will be messier than any stats class.
 
-- the Reading Matrix
 
-- the Meeting Prep template
+## In undergrad you learn...
 
-[Download the toolkit](https://docs.google.com/document/d/18bE6di4qFSmfhgz3v7G_YqBHfmXu4NgM1iptDdrXAzc/edit?usp=sharing)
+- how research questions map on to statistical tests
+- how to run statistical tests in a particular software
+- how to interpret the results of statistical test
+- how to write up the results of statistical tests
+
+
+> You have taken a lot of research methods courses, but don't be surprised when you find yourself unprepared for dealing with data in the real world
+
+---
+
+## In research, you also need to know...
+
+::::: columns
+::: {.column width="50%"}
+
+- how to set up your survey platform to prevent participants giving you messy data
+- how to get your data out of the collection platform and into your analysis platform
+- how to organise your project files so you can find things in 6 months time
+
+:::
+
+
+::: {.column width="50%"}
+
+
+
+:::
+
+:::::
+
+---
+
+## In research, you also need to know...
+
+::::: columns
+::: {.column width="50%"}
+
+- how to set up your survey platform to prevent participants giving you messy data
+- how to get your data out of the collection platform and into your analysis platform
+- how to organise your project files so you can find things in 6 months time
+
+:::
+
+
+::: {.column width="50%"}
+- how to make sense of variable names and coding schemes you didn't choose
+- how to combine many data files into one
+- how to make wide data long
+- how to reverse score items
+- how to make a data dictionary
+
+
+:::
+
+:::::
+
+---
+
+## how do I learn all that?
+
+Free workshops: [register here](https://www.revealresearch.org/events)
+
+- Dec 18- The Messy Middle 
+- Jan 21- Data Disasters and How to Avoid Them
+
+
+Paid course: [register here](https://www.revealresearch.org/store/p/summer-of-r)
+
+Summer of R ($120)
+
+- 6 weeks, 1 hour every Friday afternoon
+- learn how to use code to clean, wrangle, and visualise your data | real psychology datasets, practice problems, community | Jan 15th - Feb 19th
 
 
 
 ---
 
+# take home message 
 
-::::: columns
-::: {.column width="60%"}
-![](productive.png)
+## surprise
 
-:::
-::::
+- you will forget
+- reading for research is different
+- your supervisor expects you to set the agenda
+- your data will be messy
+
+## solution
+
+- set up your everything notebook
+- read to find patterns (reading matrix) and link to your project (reaction)
+- have a curious conversation
+- sign up for data events
+
+
 
 ---
 
-
 ::::: columns
-::: {.column width="60%"}
+::: {.column width="50%"}
 
 ![](productive.png)
 
 :::
 
 
-::: {.column width="40%"}
+::: {.column width="50%"}
 
 Extra pie pieces...
 
@@ -357,8 +484,8 @@ Extra pie pieces...
 -   bouncing ideas around with someone who knows
 -   getting really good feedback
 
-
 :::
+
 :::::
 
 
@@ -368,24 +495,11 @@ Extra pie pieces...
 <br>
 
 
-::::: columns
-::: {.column width="30%"}
-
-[FAQ coaching](https://docs.google.com/document/d/1naNaA4Lm2h5z1M2WZXyChO7IOVm9bEfwVhg_KB2rVlg/edit?usp=sharing)
-
-
-:::
-
-::: {.column width="70%"}
-
-
-[FAQ writing review](https://docs.google.com/document/d/1RqOGPRnjNd3VqWx0reccfgHQZ80FkAjB3M27nwIh2zk/edit?usp=sharing) and [Demo video](https://youtu.be/-9XJruotAH8)
-
-:::
-:::::
+[Book a free call](https://calendly.com/revealresearchcoach/30min)
 
 
 ---
+
 
 ## questions... ask me anything
 
@@ -397,29 +511,10 @@ These slides are available at...
 
 <br>
 
-[www.jennyslides.netlify.app/wtf-tools/](https://jennyslides.netlify.app/wtf-tools/)
-
-
----
+[www.jennyslides.netlify.app/wtf-surprise/](https://jennyslides.netlify.app/wtf-surprise/)
 
 
 
-## thanks for coming!
-
-- Send me picture of your Everything Notebook!!
-
-**revealresearchcoach@gmail.com**
-
-- Join us for workshops in coming weeks...
-
-    - May 29 Make the moves your marker expects
-    - June 12 (TBD)
-        - Data Management for Beginners OR
-        - How to Stop Dreading Your Discussion
-
-- Interested in coaching or writing review? 
-
-    - Book a [free discovery call](https://calendly.com/jennyrichmond/30min)
 
 
 
