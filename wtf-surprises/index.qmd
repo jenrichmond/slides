@@ -18,7 +18,7 @@ format:
 
 <br>
 
-[www.jennyslides.netlify.app/wtf-surprise/](https://jennyslides.netlify.app/wtf-surprise/)
+[www.jennyslides.netlify.app/wtf-surprises/](https://jennyslides.netlify.app/wtf-surprises/)
 
 
 ---
@@ -511,7 +511,7 @@ These slides are available at...
 
 <br>
 
-[www.jennyslides.netlify.app/wtf-surprise/](https://jennyslides.netlify.app/wtf-surprise/)
+[www.jennyslides.netlify.app/wtf-surprises/](https://jennyslides.netlify.app/wtf-surprises/)
 
 
 
