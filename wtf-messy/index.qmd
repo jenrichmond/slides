@@ -1,0 +1,327 @@
+---
+title: "what they forgot to teach you about doing research"
+subtitle: "the messy middle"
+author: Jenny Richmond Ph.D
+format:
+  revealjs:
+    slide-number: c/t
+    show-slide-number: all
+    theme: dracula
+    footer: "[www.revealresearch.org](https://www.revealresearch.org)"
+  pdf: default
+---
+
+##  {.center}
+
+### These slides are available at...
+
+<br>
+
+[www.jennyslides.netlify.app/wtf-messy/](https://jennyslides.netlify.app/wtf-messy/)
+
+------------------------------------------------------------------------
+
+## hi, I'm Jen
+
+![](unsw.png){fig-align="center"}
+
+------------------------------------------------------------------------
+
+![](threeservices.png){fig-align="center"}
+
+<br>
+
+<https://calendly.com/revealresearchcoach/30min>
+
+------------------------------------------------------------------------
+
+## Is this you?
+
+::::: columns
+::: {.column width="50%"}
+1.  You say "I'll sort that out later" a lot.
+2.  Your thesis folder keeps you up at night.
+3.  You are not always sure that you can trust your data.
+4.  Submission is creeping up on you and the roadmap is fuzzy.
+:::
+
+::: {.column width="50%"}
+![](mess.jpeg)
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## The messy middle
+
+<br>
+
+You know how to start a project. <br>
+
+You know how to write it up.
+
+<br>
+
+**Nobody teaches the bit in between.**
+
+------------------------------------------------------------------------
+
+## today...
+
+| instead of             | try                                |
+|------------------------|------------------------------------|
+| sort it out later      | document it now                    |
+| fret about files       | everything has a place             |
+| doubt your data        | trust it, because you can trace it |
+| sweat about submission | plan with the end in mind          |
+
+# 1. Be honest, are you really going to "sort that out later"?
+
+## Things you will regret not sorting out
+
+-   I'll write down what I was thinking when I decided X later
+
+-   I'll make a note what each variable name means later
+
+-   I'll move those thesis files off my Desktop later
+
+-   I'll keep track of why I excluded that participant later
+
+-   I'll write down that weird thing that happened in the testing session later
+
+-   I'll rename final_FINAL_v3.docx later
+
+-   I'll write down that question for my supervisor later
+
+-   I'll make a note about that limitation for my discussion later
+
+-   I'll back that up later
+
+# What would it look like to sort that out now? How long would it take?
+
+------------------------------------------------------------------------
+
+### write it down
+
+-   I'll write down what I was thinking when I decided X later
+-   I'll make a note what each variable name means later
+-   I'll keep track of why I excluded that participant later
+-   I'll write down that question for my supervisor later
+-   I'll write down that weird thing that happened in the testing session later
+-   I'll make a note about that limitation for my discussion later
+
+---
+
+### write it down
+
+-   I'll write down what I was thinking when I decided X later
+-   I'll make a note what each variable name means later
+-   I'll keep track of why I excluded that participant later
+-   I'll write down that question for my supervisor later
+-   I'll write down that weird thing that happened in the testing session later
+-   I'll make a note about that limitation for my discussion later
+
+### clean it up
+
+-   I'll move those thesis files off my Desktop later
+-   I'll rename final_FINAL_v3.docx later
+-   I'll back that up later
+
+## The GTD 2 min rule
+
+<iframe width="860" height="615" src="https://www.youtube.com/embed/5_-YOdwUDsg?si=_mjpZsBL1RJQY-Yv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+
+</iframe>
+
+## Where should I write it?
+
+**The Everything Notebook**
+
+Your project log. Every time you work on your project, add a quick entry:
+
+-   the date
+-   what you did
+-   how it went
+-   what's next
+
+# 2. Are your files causing you anxiety?
+
+
+
+## Does your thesis folder look like this?
+
+![](all%20in%20one%20folder.png)
+
+------------------------------------------------------------------------
+
+## Every file has a home
+
+::::: columns
+::: {.column width="50%"}
+
+-   Numbers keep folders in order
+-   Raw data gets its own folder
+-   Keep your working files current
+- Move old files you are scared to delete to the archive folder
+- Use cloud backup (OneDrive, DropBox)
+
+[my_organised_project_template](https://github.com/jenrichmond/my_organised_project)
+
+:::
+
+
+::: {.column width="50%"}
+
+ ![](organised_folder.png){width="600"}
+ 
+:::
+:::::
+
+ 
+
+## Name files with future you in mind
+
+| Instead of             | Try                                |
+|------------------------|------------------------------------|
+| `thesis_final_v2.docx` | `2026-12-18_thesis-draft_v03.docx` |
+| `data_clean_NEW.csv`   | `2026-12-18_survey_processed.csv`  |
+| `Q7 results.png`       | `fig03_anxiety-by-group.png`       |
+
+-   **Dates first:** YYYY-MM-DD, so files sort in order
+-   **No spaces:** use `-` and `_` instead
+-   **Versions, not "final":** v01, v02, v03 … there is no final
+
+
+# 3. Are you sure you can trust your data? 
+
+## Can you answer these data questions?
+
+::: incremental
+-   Which file contains your raw untouched data? 
+-   Which participants did you exclude from your analysis, and why?
+-   What does the column `Q6_r_new` contain?
+-   Could you redo your data cleaning tomorrow if you had to?
+:::
+
+---
+
+## three things to make your data more trustworthy
+
+1. your raw data is read-only
+2. make a data dictionary
+3. record every step from raw -> analysable -> analysed
+
+## your raw data is read-only
+
+- keep raw data in its own folder
+- never edit it
+- work on a copy 
+
+
+
+## write a data dictionary
+
+| Variable | What it means          | Values                           |
+|----------|------------------------|----------------------------------|
+| `Q6_r`   | Brief Resilience Scale Item 6, reverse-scored | 1 = Strongly Agree, 5 = Strongly Disagree                              |
+| `cond`   | Experimental condition | 1 = control, 2 = intervention    |
+| `excl`   | Excluded from analysis | 0 = kept, 1 = excluded (see log) |
+
+One row for every column in your spreadsheet. Write it while you still remember what each column means.
+
+---
+
+
+![](data_dict.png)
+[Crystal Lewis re data dictionary](https://cghlewis.com/blog/data_dictionary/)
+
+---
+
+
+## record every step from raw to analysis
+
+
+-   **Point and click** (Excel, SPSS, Jamovi): write each step in your everything notebook, in order.
+-   **Code** (R or syntax files): your script is the record. Use comments to document what the code is doing and why. 
+
+> The test: could someone else get from your raw data to your results using just your notes?
+
+
+
+# 4. Can you see the roadmap from now until submission?
+
+## Most students feel write-up panic
+
+::: incremental
+-   **To do lists work forwards.** "What should I work on this week?" only focusses on the next step.
+-   **Everything runs over.** Data collection runs long. Analysis takes longer. Feedback takes a fortnight.
+-   **Then the crunch comes.** Suddenly it's four weeks to submission, and the General Discussion is a blank page.
+:::
+
+
+## Plan backwards from the end
+
+Start at submission and work back. Give yourself a deadline for each step and factor in time for feedback. 
+
+::::: columns
+::: {.column width="80%"}
+
+![](timeline.png)
+:::
+
+
+::: {.column width="20%"}
+
+
+[timeline_link](https://docs.google.com/spreadsheets/d/1YRTZbm6b7mK5Q06eY3GlI_CPelXDIZz5H7TN2HAakY0/edit?usp=sharing)
+
+
+:::
+:::::
+
+
+# Take home
+
+## These things will help with the mess
+
+1.  Everything notebook.
+2.  Folder structure.
+3.  Data dictionary. 
+4.  Backwards plan
+
+
+## Coming up: Summer of R
+
+Six live sessions, working with real data, learning how to write code to wrangle it into something analysable. 
+
+<br>
+
+**Fridays, 15 January to 19 February 2027, 12–1pm AEDT**
+
+<br>
+
+$120 · [Register here](https://www.revealresearch.org/events)
+
+
+
+## Thanks for coming
+
+<br>
+
+[www.jennyslides.netlify.app/wtf-messy/](www.jennyslides.netlify.app/wtf-messy/)
+
+<br>
+
+Need help? Book a chat at [https://calendly.com/revealresearchcoach/30min](https://calendly.com/revealresearchcoach/30min)
+
+<br>
+
+Follow @revealresearchcoach for more of the stuff nobody teaches you about research
+
+<br>
+
+Questions... 
+
+
+
+
